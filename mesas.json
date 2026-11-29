@@ -1,30 +1,6 @@
 {
- "atualizado": "2026-11-28T02:40:31+00:00",
+ "atualizado": "2026-11-29T01:14:58+00:00",
  "itens": [
-  {
-   "slug": "odisseia-dos-lordes-dragoes-4x844vrw",
-   "nome": "Odisseia dos Lordes Dragões",
-   "url": "https://mesaquest.com.br/mesas/odisseia-dos-lordes-dragoes-4x844vrw",
-   "mestre": "Henrique Müller",
-   "sistema": "Dungeons & Dragons 5.5e (2024)",
-   "descricao": "“O tempo dos heróis chegou. A eternidade observa.” “Na alvorada dos tempos, juramentos foram feitos. Juramentos que moldaram reinos, acalmaram tempestades e contiveram a ira dos deuses. Mas juramentos são frágeis. E o…",
-   "inicio": "2026-11-28T20:00:00-03:00",
-   "fim": "2026-11-28T23:00:00-03:00",
-   "vagas": 0,
-   "lotada": true,
-   "preco": "R$ 100,00/mês",
-   "nivel": "Todos os níveis",
-   "tipo": "Campanha",
-   "frequencia": "Quinzenal",
-   "duracao_min": 180,
-   "ferramentas": [
-    "Foundry VTT",
-    "VDO Ninja"
-   ],
-   "ao_vivo": true,
-   "criada_em": "2025-12-02T04:50:27.695Z",
-   "capa": "img/mq/odisseia-dos-lordes-dragoes-4x844vrw.webp"
-  },
   {
    "slug": "vecna-a-beira-da-ruina-e998t6hx",
    "nome": "Vecna À Beira da Ruína",
@@ -240,6 +216,30 @@
    "ao_vivo": true,
    "criada_em": "2025-12-02T04:32:38.989Z",
    "capa": "img/mq/descida-ao-avernus-n9a4dynt.webp"
+  },
+  {
+   "slug": "odisseia-dos-lordes-dragoes-4x844vrw",
+   "nome": "Odisseia dos Lordes Dragões",
+   "url": "https://mesaquest.com.br/mesas/odisseia-dos-lordes-dragoes-4x844vrw",
+   "mestre": "Henrique Müller",
+   "sistema": "Dungeons & Dragons 5.5e (2024)",
+   "descricao": "“O tempo dos heróis chegou. A eternidade observa.” “Na alvorada dos tempos, juramentos foram feitos. Juramentos que moldaram reinos, acalmaram tempestades e contiveram a ira dos deuses. Mas juramentos são frágeis. E o…",
+   "inicio": "2026-12-12T20:00:00-03:00",
+   "fim": "2026-12-12T23:00:00-03:00",
+   "vagas": 0,
+   "lotada": true,
+   "preco": "R$ 100,00/mês",
+   "nivel": "Todos os níveis",
+   "tipo": "Campanha",
+   "frequencia": "Quinzenal",
+   "duracao_min": 180,
+   "ferramentas": [
+    "Foundry VTT",
+    "VDO Ninja"
+   ],
+   "ao_vivo": true,
+   "criada_em": "2025-12-02T04:50:27.695Z",
+   "capa": "img/mq/odisseia-dos-lordes-dragoes-4x844vrw.webp"
   }
  ]
 }
