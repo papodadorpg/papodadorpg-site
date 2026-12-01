@@ -1,13 +1,7 @@
 {
- "atualizado": "2026-11-30T01:55:28+00:00",
+ "atualizado": "2026-12-01T09:23:42+00:00",
  "aovivo": [],
  "agendadas": [
-  {
-   "id": "Y97C1FzIjNA",
-   "titulo": "D&D 5.5 Vecna À Beira da Ruína - Episódio 45",
-   "inicio": "2026-11-30T23:45:00+00:00",
-   "capa": "img/yt/Y97C1FzIjNA-g.webp"
-  },
   {
    "id": "27aknzN22kQ",
    "titulo": "D&D 5.5 Contos dos Reinos Esquecidos - Episódio 03",
@@ -59,11 +53,17 @@
  ],
  "itens": [
   {
+   "id": "Y97C1FzIjNA",
+   "titulo": "D&D 5.5 Vecna À Beira da Ruína - Episódio 45 | Difíceis Decisões",
+   "data": "2026-12-01T03:23:42+00:00",
+   "capa": "img/yt/Y97C1FzIjNA.jpg",
+   "capa_grande": "img/yt/Y97C1FzIjNA-g.webp"
+  },
+  {
    "id": "PJFR0ZeW2VE",
    "titulo": "LIVE DE ALMOÇO 🍗 Bate-papo sobre RPG, D&D e mesas ao vivo | Papo Dado RPG",
    "data": "2026-11-27T16:40:23+00:00",
-   "capa": "img/yt/PJFR0ZeW2VE.jpg",
-   "capa_grande": "img/yt/PJFR0ZeW2VE-g.webp"
+   "capa": "img/yt/PJFR0ZeW2VE.jpg"
   },
   {
    "id": "alRwGkZzftI",
@@ -84,19 +84,18 @@
    "capa": "img/yt/fgWeBJ7Idk0.jpg"
   },
   {
-   "id": "9Oxr1N7QwY0",
-   "titulo": "D&D 5.5 A Lua Tortuosa - Episódio 06 | A Vida Imita A Arte",
-   "data": "2026-11-22T04:52:44+00:00",
-   "capa": "img/yt/9Oxr1N7QwY0.jpg"
-  },
-  {
-   "id": "Lq4wJaNmYEQ",
-   "titulo": "NUNCA CONFIE NUMA BRUXA... Contos dos Reinos Esquecidos Ep. 02 | Highlights D&D 5.5",
-   "data": "2026-11-22T04:47:28+00:00",
-   "capa": "img/yt/Lq4wJaNmYEQ.jpg"
+   "id": "-uJhMA1DBOg",
+   "titulo": "Protocolo Zero | Oneshot de terror e sobrevivência em Terra Devastada",
+   "data": "2026-11-22T09:23:42+00:00",
+   "capa": "img/yt/-uJhMA1DBOg.jpg"
   }
  ],
  "shorts": [
+  {
+   "id": "Dg99PhzAXlw",
+   "titulo": "Cadê o meu braço? 💀 | Vecna: À Beira da Ruína (D&D)",
+   "capa": "img/yt/Dg99PhzAXlw-s.webp"
+  },
   {
    "id": "_a0D8RkcJNI",
    "titulo": "Os novos Lordes Dragões 🐉 | Odisseia dos Lordes Dragões (D&D)",
@@ -131,11 +130,6 @@
    "id": "InWA3LcKlNo",
    "titulo": "Se eu fosse você, ficaria de joelhos ⚡ | Odisseia dos Lordes Dragões (D&D)",
    "capa": "img/yt/InWA3LcKlNo-s.webp"
-  },
-  {
-   "id": "jfsLFTyTB9w",
-   "titulo": "A flor que nasceu do chão 🌺 | Além do Mar Sem Fim (D&D)",
-   "capa": "img/yt/jfsLFTyTB9w-s.webp"
   }
  ]
 }
