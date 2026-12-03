@@ -1,30 +1,6 @@
 {
- "atualizado": "2026-12-02T16:06:12+00:00",
+ "atualizado": "2026-12-03T20:33:18+00:00",
  "itens": [
-  {
-   "slug": "fantasmas-de-saltmarsh-507ts3gb",
-   "nome": "Fantasmas de Saltmarsh",
-   "url": "https://mesaquest.com.br/mesas/fantasmas-de-saltmarsh-507ts3gb",
-   "mestre": "Henrique Müller",
-   "sistema": "Dungeons & Dragons 5.5e (2024)",
-   "descricao": "⚓ \"Ouçam, marujos... deixem que um velho lhes conte sobre Saltmarsh...\" “Reúnam-se, reúnam-se... Tragam o rum, e não interrompam, se quiserem dormir em paz esta noite.” O velho ergueu a caneca com mãos trêmulas…",
-   "inicio": "2026-12-02T20:00:00-03:00",
-   "fim": "2026-12-02T23:00:00-03:00",
-   "vagas": 0,
-   "lotada": true,
-   "preco": "R$ 100,00/mês",
-   "nivel": "Todos os níveis",
-   "tipo": "Campanha",
-   "frequencia": "Quinzenal",
-   "duracao_min": 180,
-   "ferramentas": [
-    "Foundry VTT",
-    "VDO Ninja"
-   ],
-   "ao_vivo": true,
-   "criada_em": "2025-12-02T04:05:59.217Z",
-   "capa": "img/mq/fantasmas-de-saltmarsh-507ts3gb.webp"
-  },
   {
    "slug": "autoral-alem-do-mar-sem-fim-rasf80y8",
    "nome": "[Autoral] Além do Mar Sem Fim",
@@ -240,6 +216,30 @@
    "ao_vivo": true,
    "criada_em": "2026-10-22T16:09:32.708Z",
    "capa": "img/mq/contos-dos-reinos-esquecidos-ja99t4h7.webp"
+  },
+  {
+   "slug": "fantasmas-de-saltmarsh-507ts3gb",
+   "nome": "Fantasmas de Saltmarsh",
+   "url": "https://mesaquest.com.br/mesas/fantasmas-de-saltmarsh-507ts3gb",
+   "mestre": "Henrique Müller",
+   "sistema": "Dungeons & Dragons 5.5e (2024)",
+   "descricao": "⚓ \"Ouçam, marujos... deixem que um velho lhes conte sobre Saltmarsh...\" “Reúnam-se, reúnam-se... Tragam o rum, e não interrompam, se quiserem dormir em paz esta noite.” O velho ergueu a caneca com mãos trêmulas…",
+   "inicio": "2026-12-16T20:00:00-03:00",
+   "fim": "2026-12-16T23:00:00-03:00",
+   "vagas": 0,
+   "lotada": true,
+   "preco": "R$ 100,00/mês",
+   "nivel": "Todos os níveis",
+   "tipo": "Campanha",
+   "frequencia": "Quinzenal",
+   "duracao_min": 180,
+   "ferramentas": [
+    "Foundry VTT",
+    "VDO Ninja"
+   ],
+   "ao_vivo": true,
+   "criada_em": "2025-12-02T04:05:59.217Z",
+   "capa": "img/mq/fantasmas-de-saltmarsh-507ts3gb.webp"
   }
  ]
 }

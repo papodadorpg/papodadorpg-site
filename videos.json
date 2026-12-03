@@ -1,13 +1,7 @@
 {
- "atualizado": "2026-12-02T16:06:03+00:00",
+ "atualizado": "2026-12-03T20:33:08+00:00",
  "aovivo": [],
  "agendadas": [
-  {
-   "id": "DiNJ5U0nMEs",
-   "titulo": "D&D 5.5 Fantasmas de Saltmarsh - Episódio 35",
-   "inicio": "2026-12-02T23:00:00+00:00",
-   "capa": "img/yt/DiNJ5U0nMEs-g.webp"
-  },
   {
    "id": "drnhz0kFXu0",
    "titulo": "D&D 5.5 Além do Mar Sem Fim - Episódio 24",
@@ -47,11 +41,17 @@
  ],
  "itens": [
   {
+   "id": "DiNJ5U0nMEs",
+   "titulo": "D&D 5.5 Fantasmas de Saltmarsh - Episódio 35 | Invasão de Domicílio",
+   "data": "2026-12-03T03:33:08+00:00",
+   "capa": "img/yt/DiNJ5U0nMEs.jpg",
+   "capa_grande": "img/yt/DiNJ5U0nMEs-g.webp"
+  },
+  {
    "id": "27aknzN22kQ",
    "titulo": "D&D 5.5 Contos dos Reinos Esquecidos - Episódio 03.1 | O Porão da Bruxa",
    "data": "2026-12-02T01:06:03+00:00",
-   "capa": "img/yt/27aknzN22kQ.jpg",
-   "capa_grande": "img/yt/27aknzN22kQ-g.webp"
+   "capa": "img/yt/27aknzN22kQ.jpg"
   },
   {
    "id": "Y97C1FzIjNA",
@@ -76,15 +76,14 @@
    "titulo": "D&D 5.5 Príncipes do Apocalipse - Episódio 13 | Com a Graça de Bane",
    "data": "2026-11-25T03:08:44+00:00",
    "capa": "img/yt/qriyMbxh2V8.jpg"
-  },
-  {
-   "id": "fgWeBJ7Idk0",
-   "titulo": "O PAVÃO GANHOU VIDA! A Lua Tortuosa Ep. 06 | Highlights D&D 5.5 de Terror (The Crooked Moon)",
-   "data": "2026-11-22T22:52:44+00:00",
-   "capa": "img/yt/fgWeBJ7Idk0.jpg"
   }
  ],
  "shorts": [
+  {
+   "id": "h6IwZarJgu0",
+   "titulo": "Eu aprecio a sinceridade ⚓ | Fantasmas de Saltmarsh (D&D)",
+   "capa": "img/yt/h6IwZarJgu0-s.webp"
+  },
   {
    "id": "49BWkQRjLns",
    "titulo": "Galinha morta-viva 🐔 | Contos dos Reinos Esquecidos (D&D)",
@@ -119,11 +118,6 @@
    "id": "0YfdgEOEjZs",
    "titulo": "Eu sou a terra ⚡ | Maldição de Strahd (D&D)",
    "capa": "img/yt/0YfdgEOEjZs-s.webp"
-  },
-  {
-   "id": "jDcNwfP49QQ",
-   "titulo": "O coveiro dançando na chuva 🌧️ | A Lua Tortuosa (D&D de terror)",
-   "capa": "img/yt/jDcNwfP49QQ-s.webp"
   }
  ]
 }
