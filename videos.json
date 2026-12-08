@@ -1,13 +1,7 @@
 {
- "atualizado": "2026-12-07T01:52:13+00:00",
+ "atualizado": "2026-12-08T06:45:20+00:00",
  "aovivo": [],
  "agendadas": [
-  {
-   "id": "I9oiXKYQO_0",
-   "titulo": "D&D 5.5 Maldição de Strahd - Episódio 37",
-   "inicio": "2026-12-07T23:30:00+00:00",
-   "capa": "img/yt/I9oiXKYQO_0-g.webp"
-  },
   {
    "id": "jZ21GZQmEr0",
    "titulo": "D&D 5.5 Descida ao Avernus - Episódio 35",
@@ -23,11 +17,17 @@
  ],
  "itens": [
   {
+   "id": "I9oiXKYQO_0",
+   "titulo": "D&D 5.5 Maldição de Strahd - Episódio 37 | A Passagem de Tsolenka",
+   "data": "2026-12-08T03:45:20+00:00",
+   "capa": "img/yt/I9oiXKYQO_0.jpg",
+   "capa_grande": "img/yt/I9oiXKYQO_0-g.webp"
+  },
+  {
    "id": "9Ul4-XIF8LY",
    "titulo": "LIVE DE ALMOÇO 🍗 Bate-papo sobre RPG, D&D e mesas ao vivo | Papo Dado RPG",
    "data": "2026-12-04T16:26:21+00:00",
-   "capa": "img/yt/9Ul4-XIF8LY.jpg",
-   "capa_grande": "img/yt/9Ul4-XIF8LY-g.webp"
+   "capa": "img/yt/9Ul4-XIF8LY.jpg"
   },
   {
    "id": "drnhz0kFXu0",
@@ -52,15 +52,14 @@
    "titulo": "D&D 5.5 Vecna À Beira da Ruína - Episódio 45 | Difíceis Decisões",
    "data": "2026-12-01T03:23:42+00:00",
    "capa": "img/yt/Y97C1FzIjNA.jpg"
-  },
-  {
-   "id": "alRwGkZzftI",
-   "titulo": "UM OU DOIS PRA SALVAR O XATAR! Príncipes do Apocalipse Ep. 13 | Highlights D&D 5.5",
-   "data": "2026-11-29T01:41:02+00:00",
-   "capa": "img/yt/alRwGkZzftI.jpg"
   }
  ],
  "shorts": [
+  {
+   "id": "5vktEl6YpiM",
+   "titulo": "Isso não foi uma coisa boa 🕯️ | Maldição de Strahd (D&D)",
+   "capa": "img/yt/5vktEl6YpiM-s.webp"
+  },
   {
    "id": "-Q-D4cc_ygU",
    "titulo": "Quem são vocês? 🐺 | Além do Mar Sem Fim (D&D)",
@@ -95,11 +94,6 @@
    "id": "CESdJDRlFaI",
    "titulo": "A Droop quis ajudar o esqueleto 💀 | Descida ao Avernus (D&D)",
    "capa": "img/yt/CESdJDRlFaI-s.webp"
-  },
-  {
-   "id": "XORyfJ21qhM",
-   "titulo": "Passou pra mim a maldição 🎲 | Príncipes do Apocalipse (D&D)",
-   "capa": "img/yt/XORyfJ21qhM-s.webp"
   }
  ]
 }
