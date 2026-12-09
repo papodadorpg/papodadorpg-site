@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T06:45:20+00:00",
+ "atualizado": "2026-12-09T04:47:11+00:00",
  "aovivo": [],
  "agendadas": [
   {
@@ -9,19 +9,85 @@
    "capa": "img/yt/jZ21GZQmEr0-g.webp"
   },
   {
+   "id": "cxoFOHYq2sw",
+   "titulo": "LIVE DE ALMOÇO 🍗 Bate-papo sobre RPG, D&D e mesas ao vivo | Papo Dado RPG",
+   "inicio": "2026-12-11T15:00:00+00:00",
+   "capa": "img/yt/cxoFOHYq2sw-g.webp"
+  },
+  {
    "id": "bZSfjIe5qrg",
    "titulo": "D&D 5.5 Odisseia dos Lordes Dragões - Episódio 24",
    "inicio": "2026-12-12T23:00:00+00:00",
    "capa": "img/yt/bZSfjIe5qrg-g.webp"
+  },
+  {
+   "id": "ZjOFXGglvjY",
+   "titulo": "D&D 5.5 Vecna À Beira da Ruína - Episódio 46",
+   "inicio": "2026-12-14T17:05:00+00:00",
+   "capa": "img/yt/ZjOFXGglvjY-g.webp"
+  },
+  {
+   "id": "fxGEPGkqhXA",
+   "titulo": "D&D 5.5 Contos dos Reinos Esquecidos - Episódio 04",
+   "inicio": "2026-12-15T17:05:00+00:00",
+   "capa": "img/yt/fxGEPGkqhXA-g.webp"
+  },
+  {
+   "id": "jA7gGbAmK5A",
+   "titulo": "D&D 5.5 Fantasmas de Saltmarsh - Episódio 36",
+   "inicio": "2026-12-16T17:05:00+00:00",
+   "capa": "img/yt/jA7gGbAmK5A-g.webp"
+  },
+  {
+   "id": "ChX5n_HJjdw",
+   "titulo": "D&D 5.5 Além do Mar Sem Fim - Episódio 25",
+   "inicio": "2026-12-17T17:05:00+00:00",
+   "capa": "img/yt/ChX5n_HJjdw-g.webp"
+  },
+  {
+   "id": "Yi9yqveCYhY",
+   "titulo": "LIVE DE ALMOÇO 🍗 Bate-papo sobre RPG, D&D e mesas ao vivo | Papo Dado RPG",
+   "inicio": "2026-12-18T17:05:00+00:00",
+   "capa": "img/yt/Yi9yqveCYhY-g.webp"
+  },
+  {
+   "id": "-bEXqbcOsbc",
+   "titulo": "D&D 5.5 A Lua Tortuosa - Episódio 07",
+   "inicio": "2026-12-19T17:10:00+00:00",
+   "capa": "img/yt/-bEXqbcOsbc-g.webp"
+  },
+  {
+   "id": "f95xygc5E00",
+   "titulo": "D&D 5.5 Maldição de Strahd - Episódio 38",
+   "inicio": "2026-12-21T17:10:00+00:00",
+   "capa": "img/yt/f95xygc5E00-g.webp"
+  },
+  {
+   "id": "_7nDSjcWkkA",
+   "titulo": "D&D 5.5 Príncipes do Apocalipse - Episódio 15",
+   "inicio": "2026-12-22T17:10:00+00:00",
+   "capa": "img/yt/_7nDSjcWkkA-g.webp"
+  },
+  {
+   "id": "iCiGWkXLpfo",
+   "titulo": "D&D 5.5 Descida ao Avernus - Episódio 36",
+   "inicio": "2026-12-23T17:10:00+00:00",
+   "capa": "img/yt/iCiGWkXLpfo-g.webp"
   }
  ],
  "itens": [
   {
+   "id": "S7sbnbUcB90",
+   "titulo": "D&D 5.5 Príncipes do Apocalipse - Episódio 14 | Sem Piedade",
+   "data": "2026-12-09T02:47:11+00:00",
+   "capa": "img/yt/S7sbnbUcB90.jpg",
+   "capa_grande": "img/yt/S7sbnbUcB90-g.webp"
+  },
+  {
    "id": "I9oiXKYQO_0",
    "titulo": "D&D 5.5 Maldição de Strahd - Episódio 37 | A Passagem de Tsolenka",
    "data": "2026-12-08T03:45:20+00:00",
-   "capa": "img/yt/I9oiXKYQO_0.jpg",
-   "capa_grande": "img/yt/I9oiXKYQO_0-g.webp"
+   "capa": "img/yt/I9oiXKYQO_0.jpg"
   },
   {
    "id": "9Ul4-XIF8LY",
@@ -46,15 +112,19 @@
    "titulo": "D&D 5.5 Contos dos Reinos Esquecidos - Episódio 03.1 | O Porão da Bruxa",
    "data": "2026-12-02T01:06:03+00:00",
    "capa": "img/yt/27aknzN22kQ.jpg"
-  },
-  {
-   "id": "Y97C1FzIjNA",
-   "titulo": "D&D 5.5 Vecna À Beira da Ruína - Episódio 45 | Difíceis Decisões",
-   "data": "2026-12-01T03:23:42+00:00",
-   "capa": "img/yt/Y97C1FzIjNA.jpg"
   }
  ],
  "shorts": [
+  {
+   "id": "d2SBzX1b5Xw",
+   "titulo": "Tira um ou dois! 🎲 | Príncipes do Apocalipse (D&D)",
+   "capa": "img/yt/d2SBzX1b5Xw-s.webp"
+  },
+  {
+   "id": "CacHeO4ZD9w",
+   "titulo": "O Strahd na ponte 🧛 | Resumo Maldição de Strahd Ep. 37 (D&D)",
+   "capa": "img/yt/CacHeO4ZD9w-s.webp"
+  },
   {
    "id": "5vktEl6YpiM",
    "titulo": "Isso não foi uma coisa boa 🕯️ | Maldição de Strahd (D&D)",
@@ -84,16 +154,6 @@
    "id": "_a0D8RkcJNI",
    "titulo": "Os novos Lordes Dragões 🐉 | Odisseia dos Lordes Dragões (D&D)",
    "capa": "img/yt/_a0D8RkcJNI-s.webp"
-  },
-  {
-   "id": "gdIQ7SRsHFU",
-   "titulo": "Quer tomar um tiro, garoto? 🔫 | O Que Restou de Nós (Terra Devastada)",
-   "capa": "img/yt/gdIQ7SRsHFU-s.webp"
-  },
-  {
-   "id": "CESdJDRlFaI",
-   "titulo": "A Droop quis ajudar o esqueleto 💀 | Descida ao Avernus (D&D)",
-   "capa": "img/yt/CESdJDRlFaI-s.webp"
   }
  ]
 }

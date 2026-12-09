@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T06:45:20+00:00",
+ "atualizado": "2026-12-09T04:47:11+00:00",
  "campanhas": {
   "strahd": {
    "playlist": "PLu-hxXZl-KUQqPuVdQ4vg71gQH-ODurab",
@@ -192,7 +192,12 @@
     {
      "id": "I9oiXKYQO_0",
      "titulo": "D&D 5.5 Maldição de Strahd - Episódio 37 | A Passagem de Tsolenka",
-     "duracao": "3:36:43"
+     "duracao": "3:36:32"
+    },
+    {
+     "id": "f95xygc5E00",
+     "titulo": "D&D 5.5 Maldição de Strahd - Episódio 38",
+     "duracao": ""
     }
    ]
   },
@@ -418,6 +423,11 @@
      "id": "Y97C1FzIjNA",
      "titulo": "D&D 5.5 Vecna À Beira da Ruína - Episódio 45 | Difíceis Decisões",
      "duracao": "3:00:38"
+    },
+    {
+     "id": "ZjOFXGglvjY",
+     "titulo": "D&D 5.5 Vecna À Beira da Ruína - Episódio 46",
+     "duracao": ""
     }
    ]
   },
@@ -493,6 +503,16 @@
      "id": "qriyMbxh2V8",
      "titulo": "D&D 5.5 Príncipes do Apocalipse - Episódio 13 | Com a Graça de Bane",
      "duracao": "3:56:34"
+    },
+    {
+     "id": "S7sbnbUcB90",
+     "titulo": "D&D 5.5 Príncipes do Apocalipse - Episódio 14 | Sem Piedade",
+     "duracao": "3:10:40"
+    },
+    {
+     "id": "_7nDSjcWkkA",
+     "titulo": "D&D 5.5 Príncipes do Apocalipse - Episódio 15",
+     "duracao": ""
     }
    ]
   },
@@ -673,6 +693,11 @@
      "id": "DiNJ5U0nMEs",
      "titulo": "D&D 5.5 Fantasmas de Saltmarsh - Episódio 35 | Invasão de Domicílio",
      "duracao": "3:38:35"
+    },
+    {
+     "id": "jA7gGbAmK5A",
+     "titulo": "D&D 5.5 Fantasmas de Saltmarsh - Episódio 36",
+     "duracao": ""
     }
    ]
   },
@@ -853,6 +878,11 @@
      "id": "jZ21GZQmEr0",
      "titulo": "D&D 5.5 Descida ao Avernus - Episódio 35",
      "duracao": ""
+    },
+    {
+     "id": "iCiGWkXLpfo",
+     "titulo": "D&D 5.5 Descida ao Avernus - Episódio 36",
+     "duracao": ""
     }
    ]
   },
@@ -1003,6 +1033,11 @@
      "id": "drnhz0kFXu0",
      "titulo": "D&D 5.5 Além do Mar Sem Fim - Episódio 24 | Aparando os Problemas",
      "duracao": "3:06:20"
+    },
+    {
+     "id": "ChX5n_HJjdw",
+     "titulo": "D&D 5.5 Além do Mar Sem Fim - Episódio 25",
+     "duracao": ""
     }
    ]
   },
@@ -1163,6 +1198,11 @@
      "id": "9Oxr1N7QwY0",
      "titulo": "D&D 5.5 A Lua Tortuosa - Episódio 06 | A Vida Imita A Arte",
      "duracao": "2:58:15"
+    },
+    {
+     "id": "-bEXqbcOsbc",
+     "titulo": "D&D 5.5 A Lua Tortuosa - Episódio 07",
+     "duracao": ""
     }
    ]
   },
@@ -1940,6 +1980,16 @@
    "playlist": "PLfEO-j05yTCI",
    "episodios": [
     {
+     "id": "Yi9yqveCYhY",
+     "titulo": "LIVE DE ALMOÇO 🍗 Bate-papo sobre RPG, D&D e mesas ao vivo | Papo Dado RPG",
+     "duracao": ""
+    },
+    {
+     "id": "cxoFOHYq2sw",
+     "titulo": "LIVE DE ALMOÇO 🍗 Bate-papo sobre RPG, D&D e mesas ao vivo | Papo Dado RPG",
+     "duracao": ""
+    },
+    {
      "id": "9Ul4-XIF8LY",
      "titulo": "LIVE DE ALMOÇO 🍗 Bate-papo sobre RPG, D&D e mesas ao vivo | Papo Dado RPG",
      "duracao": "1:17:53"
@@ -1969,6 +2019,11 @@
   "contos": {
    "playlist": "PLfXrR1KV_gis",
    "episodios": [
+    {
+     "id": "fxGEPGkqhXA",
+     "titulo": "D&D 5.5 Contos dos Reinos Esquecidos - Episódio 04",
+     "duracao": ""
+    },
     {
      "id": "27aknzN22kQ",
      "titulo": "D&D 5.5 Contos dos Reinos Esquecidos - Episódio 03.1 | O Porão da Bruxa",
