@@ -1,13 +1,7 @@
 {
- "atualizado": "2026-12-09T04:47:11+00:00",
+ "atualizado": "2026-12-10T08:50:36+00:00",
  "aovivo": [],
  "agendadas": [
-  {
-   "id": "jZ21GZQmEr0",
-   "titulo": "D&D 5.5 Descida ao Avernus - Episódio 35",
-   "inicio": "2026-12-09T23:00:00+00:00",
-   "capa": "img/yt/jZ21GZQmEr0-g.webp"
-  },
   {
    "id": "cxoFOHYq2sw",
    "titulo": "LIVE DE ALMOÇO 🍗 Bate-papo sobre RPG, D&D e mesas ao vivo | Papo Dado RPG",
@@ -77,11 +71,17 @@
  ],
  "itens": [
   {
+   "id": "jZ21GZQmEr0",
+   "titulo": "D&D 5.5 Descida ao Avernus - Episódio 35 | A Espada de Zariel",
+   "data": "2026-12-10T03:50:36+00:00",
+   "capa": "img/yt/jZ21GZQmEr0.jpg",
+   "capa_grande": "img/yt/jZ21GZQmEr0-g.webp"
+  },
+  {
    "id": "S7sbnbUcB90",
    "titulo": "D&D 5.5 Príncipes do Apocalipse - Episódio 14 | Sem Piedade",
    "data": "2026-12-09T02:47:11+00:00",
-   "capa": "img/yt/S7sbnbUcB90.jpg",
-   "capa_grande": "img/yt/S7sbnbUcB90-g.webp"
+   "capa": "img/yt/S7sbnbUcB90.jpg"
   },
   {
    "id": "I9oiXKYQO_0",
@@ -106,15 +106,19 @@
    "titulo": "D&D 5.5 Fantasmas de Saltmarsh - Episódio 35 | Invasão de Domicílio",
    "data": "2026-12-03T03:33:08+00:00",
    "capa": "img/yt/DiNJ5U0nMEs.jpg"
-  },
-  {
-   "id": "27aknzN22kQ",
-   "titulo": "D&D 5.5 Contos dos Reinos Esquecidos - Episódio 03.1 | O Porão da Bruxa",
-   "data": "2026-12-02T01:06:03+00:00",
-   "capa": "img/yt/27aknzN22kQ.jpg"
   }
  ],
  "shorts": [
+  {
+   "id": "H8Df1VFMBTI",
+   "titulo": "O King Kong do Avernus 🦍 | Descida ao Avernus (D&D)",
+   "capa": "img/yt/H8Df1VFMBTI-s.webp"
+  },
+  {
+   "id": "eadCveX5e7g",
+   "titulo": "Sem piedade: resumo do Ep. 14 ⚔️ | Príncipes do Apocalipse (D&D)",
+   "capa": "img/yt/eadCveX5e7g-s.webp"
+  },
   {
    "id": "d2SBzX1b5Xw",
    "titulo": "Tira um ou dois! 🎲 | Príncipes do Apocalipse (D&D)",
@@ -144,16 +148,6 @@
    "id": "49BWkQRjLns",
    "titulo": "Galinha morta-viva 🐔 | Contos dos Reinos Esquecidos (D&D)",
    "capa": "img/yt/49BWkQRjLns-s.webp"
-  },
-  {
-   "id": "Dg99PhzAXlw",
-   "titulo": "Cadê o meu braço? 💀 | Vecna: À Beira da Ruína (D&D)",
-   "capa": "img/yt/Dg99PhzAXlw-s.webp"
-  },
-  {
-   "id": "_a0D8RkcJNI",
-   "titulo": "Os novos Lordes Dragões 🐉 | Odisseia dos Lordes Dragões (D&D)",
-   "capa": "img/yt/_a0D8RkcJNI-s.webp"
   }
  ]
 }
