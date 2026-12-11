@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T08:50:36+00:00",
+ "atualizado": "2026-12-11T10:14:51+00:00",
  "campanhas": {
   "strahd": {
    "playlist": "PLu-hxXZl-KUQqPuVdQ4vg71gQH-ODurab",
@@ -875,14 +875,14 @@
      "duracao": "3:21:51"
     },
     {
-     "id": "jZ21GZQmEr0",
-     "titulo": "D&D 5.5 Descida ao Avernus - Episódio 35 | A Espada de Zariel",
-     "duracao": "3:40:03"
-    },
-    {
      "id": "iCiGWkXLpfo",
      "titulo": "D&D 5.5 Descida ao Avernus - Episódio 36",
      "duracao": ""
+    },
+    {
+     "id": "jZ21GZQmEr0",
+     "titulo": "D&D 5.5 Descida ao Avernus - Episódio 35 | A Espada de Zariel",
+     "duracao": "3:40:06"
     }
    ]
   },

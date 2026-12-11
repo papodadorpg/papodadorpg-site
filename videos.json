@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T08:50:36+00:00",
+ "atualizado": "2026-12-11T10:14:51+00:00",
  "aovivo": [],
  "agendadas": [
   {
@@ -110,6 +110,11 @@
  ],
  "shorts": [
   {
+   "id": "eze6fwjwpRI",
+   "titulo": "Uma última vez: a espada de Zariel ⚔️ | Descida ao Avernus Ep. 35 (D&D)",
+   "capa": "img/yt/eze6fwjwpRI-s.webp"
+  },
+  {
    "id": "H8Df1VFMBTI",
    "titulo": "O King Kong do Avernus 🦍 | Descida ao Avernus (D&D)",
    "capa": "img/yt/H8Df1VFMBTI-s.webp"
@@ -143,11 +148,6 @@
    "id": "h6IwZarJgu0",
    "titulo": "Eu aprecio a sinceridade ⚓ | Fantasmas de Saltmarsh (D&D)",
    "capa": "img/yt/h6IwZarJgu0-s.webp"
-  },
-  {
-   "id": "49BWkQRjLns",
-   "titulo": "Galinha morta-viva 🐔 | Contos dos Reinos Esquecidos (D&D)",
-   "capa": "img/yt/49BWkQRjLns-s.webp"
   }
  ]
 }
