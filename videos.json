@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T08:34:43+00:00",
+ "atualizado": "2026-12-14T08:58:47+00:00",
  "aovivo": [],
  "agendadas": [
   {
@@ -98,6 +98,11 @@
  ],
  "shorts": [
   {
+   "id": "rqMMIovHOTE",
+   "titulo": "Resumo: Odisseia dos Lordes Dragões, Episódio 24 | D&D 5.5 ao vivo",
+   "capa": "img/yt/rqMMIovHOTE-s.webp"
+  },
+  {
    "id": "45tCjVEgDA0",
    "titulo": "Surpresa! 🎉 | Odisseia dos Lordes Dragões (D&D)",
    "capa": "img/yt/45tCjVEgDA0-s.webp"
@@ -131,11 +136,6 @@
    "id": "5vktEl6YpiM",
    "titulo": "Isso não foi uma coisa boa 🕯️ | Maldição de Strahd (D&D)",
    "capa": "img/yt/5vktEl6YpiM-s.webp"
-  },
-  {
-   "id": "-Q-D4cc_ygU",
-   "titulo": "Quem são vocês? 🐺 | Além do Mar Sem Fim (D&D)",
-   "capa": "img/yt/-Q-D4cc_ygU-s.webp"
   }
  ]
 }
