@@ -906,6 +906,17 @@ function heroiDaAgenda(futuras, canal) {
 // lives programadas no YouTube para uma sessão cancelada no /admin não aparecem no topo
 const liveCancelada = (a) => EXCECOES.some((e) => e.acao === 'cancelada' && e.data === diaBR(new Date(a.inicio))
   && LIVES.some((l) => l.id === e.campanha && norm(a.titulo).includes(norm(l.nome))));
+// O horário programado no YouTube pode estar errado (ex.: live criada às 14h com o horário do momento da criação).
+// Se a live é de uma campanha da agenda e cai no mesmo dia de uma sessão, vale o horário da agenda do site (com remarcações).
+function horarioDaAgenda(a) {
+  const dia = diaBR(new Date(a.inicio)), t = norm(a.titulo);
+  for (const m of AGENDA) {
+    if (!t.includes(norm(m.nome))) continue;
+    const s = [m.proxima, m.anterior].find((d) => diaBR(d) === dia);
+    if (s) return { ...a, inicio: s.toISOString() };
+  }
+  return a;
+}
 function montarProxima() {
   prepararLives();
   const agora = Date.now(), JANELA = DURACAO_H * 3600000;
@@ -919,7 +930,7 @@ function montarProxima() {
   if (YT) {
     // 1) transmitindo agora (só confia se a coleta for recente) ou agendada que já começou
     const fresco = YT.atualizado && agora - new Date(YT.atualizado).getTime() < JANELA;
-    const agendadas = (YT.agendadas || []).filter((a) => new Date(a.inicio).getTime() + JANELA > agora && !liveCancelada(a))
+    const agendadas = (YT.agendadas || []).map(horarioDaAgenda).filter((a) => new Date(a.inicio).getTime() + JANELA > agora && !liveCancelada(a))
       .sort((a, b) => a.inicio.localeCompare(b.inicio));
     const noAr = (fresco && YT.aovivo?.[0]) || agendadas.find((a) => new Date(a.inicio).getTime() <= agora);
     if (noAr) {
