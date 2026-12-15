@@ -1,13 +1,7 @@
 {
- "atualizado": "2026-12-14T08:58:47+00:00",
+ "atualizado": "2026-12-15T14:59:09+00:00",
  "aovivo": [],
  "agendadas": [
-  {
-   "id": "ZjOFXGglvjY",
-   "titulo": "D&D 5.5 Vecna À Beira da Ruína - Episódio 46",
-   "inicio": "2026-12-14T17:05:00+00:00",
-   "capa": "img/yt/ZjOFXGglvjY-g.webp"
-  },
   {
    "id": "fxGEPGkqhXA",
    "titulo": "D&D 5.5 Contos dos Reinos Esquecidos - Episódio 04",
@@ -59,11 +53,17 @@
  ],
  "itens": [
   {
+   "id": "ZjOFXGglvjY",
+   "titulo": "D&D 5.5 Vecna À Beira da Ruína - Episódio 46 | Sua Alma É Minha!",
+   "data": "2026-12-15T03:59:09+00:00",
+   "capa": "img/yt/ZjOFXGglvjY.jpg",
+   "capa_grande": "img/yt/ZjOFXGglvjY-g.webp"
+  },
+  {
    "id": "bZSfjIe5qrg",
    "titulo": "D&D 5.5 Odisseia dos Lordes Dragões - Episódio 24 | O Retorno a Forja de Mitral",
    "data": "2026-12-13T03:34:43+00:00",
-   "capa": "img/yt/bZSfjIe5qrg.jpg",
-   "capa_grande": "img/yt/bZSfjIe5qrg-g.webp"
+   "capa": "img/yt/bZSfjIe5qrg.jpg"
   },
   {
    "id": "cxoFOHYq2sw",
@@ -88,15 +88,14 @@
    "titulo": "D&D 5.5 Maldição de Strahd - Episódio 37 | A Passagem de Tsolenka",
    "data": "2026-12-08T03:45:20+00:00",
    "capa": "img/yt/I9oiXKYQO_0.jpg"
-  },
-  {
-   "id": "9Ul4-XIF8LY",
-   "titulo": "LIVE DE ALMOÇO 🍗 Bate-papo sobre RPG, D&D e mesas ao vivo | Papo Dado RPG",
-   "data": "2026-12-04T16:26:21+00:00",
-   "capa": "img/yt/9Ul4-XIF8LY.jpg"
   }
  ],
  "shorts": [
+  {
+   "id": "Ac-c8J-MOBM",
+   "titulo": "Eu sou Acererak | Vecna À Beira da Ruína, D&D 5.5 ao vivo",
+   "capa": "img/yt/Ac-c8J-MOBM-s.webp"
+  },
   {
    "id": "rqMMIovHOTE",
    "titulo": "Resumo: Odisseia dos Lordes Dragões, Episódio 24 | D&D 5.5 ao vivo",
@@ -131,11 +130,6 @@
    "id": "CacHeO4ZD9w",
    "titulo": "O Strahd na ponte 🧛 | Resumo Maldição de Strahd Ep. 37 (D&D)",
    "capa": "img/yt/CacHeO4ZD9w-s.webp"
-  },
-  {
-   "id": "5vktEl6YpiM",
-   "titulo": "Isso não foi uma coisa boa 🕯️ | Maldição de Strahd (D&D)",
-   "capa": "img/yt/5vktEl6YpiM-s.webp"
   }
  ]
 }
