@@ -1,13 +1,13 @@
 {
- "atualizado": "2026-12-16T09:11:53+00:00",
- "aovivo": [],
- "agendadas": [
+ "atualizado": "2026-12-17T01:25:05+00:00",
+ "aovivo": [
   {
    "id": "jA7gGbAmK5A",
    "titulo": "D&D 5.5 Fantasmas de Saltmarsh - Episódio 36",
-   "inicio": "2026-12-16T17:05:00+00:00",
    "capa": "img/yt/jA7gGbAmK5A-g.webp"
-  },
+  }
+ ],
+ "agendadas": [
   {
    "id": "ChX5n_HJjdw",
    "titulo": "D&D 5.5 Além do Mar Sem Fim - Episódio 25",
@@ -86,6 +86,16 @@
  ],
  "shorts": [
   {
+   "id": "u3bpE8A8zQg",
+   "titulo": "Coitada da empregada | Fantasmas de Saltmarsh Ep. 35 #shorts",
+   "capa": "img/yt/u3bpE8A8zQg-s.webp"
+  },
+  {
+   "id": "X5xjyvAafsM",
+   "titulo": "A Cidadela Sem Sol (The Sunless Citadel) em D&D 5.5 | Contos dos Reinos Esquecidos Ep. 4 #shorts",
+   "capa": "img/yt/X5xjyvAafsM-s.webp"
+  },
+  {
    "id": "K1YSHr_j4Oc",
    "titulo": "Cagado de sangue de aranha | Contos dos Reinos Esquecidos Ep. 3 #shorts",
    "capa": "img/yt/K1YSHr_j4Oc-s.webp"
@@ -114,16 +124,6 @@
    "id": "eze6fwjwpRI",
    "titulo": "Uma última vez: a espada de Zariel ⚔️ | Descida ao Avernus Ep. 35 (D&D)",
    "capa": "img/yt/eze6fwjwpRI-s.webp"
-  },
-  {
-   "id": "H8Df1VFMBTI",
-   "titulo": "O King Kong do Avernus 🦍 | Descida ao Avernus (D&D)",
-   "capa": "img/yt/H8Df1VFMBTI-s.webp"
-  },
-  {
-   "id": "eadCveX5e7g",
-   "titulo": "Sem piedade: resumo do Ep. 14 ⚔️ | Príncipes do Apocalipse (D&D)",
-   "capa": "img/yt/eadCveX5e7g-s.webp"
   }
  ]
 }
