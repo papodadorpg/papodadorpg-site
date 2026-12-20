@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T23:01:06+00:00",
+ "atualizado": "2026-12-20T23:33:45+00:00",
  "aovivo": [],
  "agendadas": [
   {
@@ -23,11 +23,17 @@
  ],
  "itens": [
   {
+   "id": "-bEXqbcOsbc",
+   "titulo": "D&D 5.5 A Lua Tortuosa - Episódio 07 | O Jardim das Bergamotas",
+   "data": "2026-12-20T04:33:45+00:00",
+   "capa": "img/yt/-bEXqbcOsbc.jpg",
+   "capa_grande": "img/yt/-bEXqbcOsbc-g.webp"
+  },
+  {
    "id": "Yi9yqveCYhY",
    "titulo": "LIVE DE ALMOÇO 🍗 Bate-papo sobre RPG, D&D e mesas ao vivo | Papo Dado RPG",
    "data": "2026-12-18T16:42:30+00:00",
-   "capa": "img/yt/Yi9yqveCYhY.jpg",
-   "capa_grande": "img/yt/Yi9yqveCYhY-g.webp"
+   "capa": "img/yt/Yi9yqveCYhY.jpg"
   },
   {
    "id": "ChX5n_HJjdw",
@@ -52,15 +58,14 @@
    "titulo": "D&D 5.5 Vecna À Beira da Ruína - Episódio 46 | Sua Alma É Minha!",
    "data": "2026-12-15T03:59:09+00:00",
    "capa": "img/yt/ZjOFXGglvjY.jpg"
-  },
-  {
-   "id": "bZSfjIe5qrg",
-   "titulo": "D&D 5.5 Odisseia dos Lordes Dragões - Episódio 24 | O Retorno a Forja de Mitral",
-   "data": "2026-12-13T03:34:43+00:00",
-   "capa": "img/yt/bZSfjIe5qrg.jpg"
   }
  ],
  "shorts": [
+  {
+   "id": "8y30Wc_kHmo",
+   "titulo": "D&D de terror: tabuleiro Ouija, chá fantasma e doninhas | A Lua Tortuosa Ep. 7 #shorts",
+   "capa": "img/yt/8y30Wc_kHmo-s.webp"
+  },
   {
    "id": "fLKUqlQZjKE",
    "titulo": "O espelho quebrado | A Lua Tortuosa Ep. 6 #shorts",
@@ -95,11 +100,6 @@
    "id": "K1YSHr_j4Oc",
    "titulo": "Cagado de sangue de aranha | Contos dos Reinos Esquecidos Ep. 3 #shorts",
    "capa": "img/yt/K1YSHr_j4Oc-s.webp"
-  },
-  {
-   "id": "st1XxM-k-VM",
-   "titulo": "Acererak se levantou do trono | Vecna À Beira da Ruína Ep. 46 #shorts",
-   "capa": "img/yt/st1XxM-k-VM-s.webp"
   }
  ]
 }
