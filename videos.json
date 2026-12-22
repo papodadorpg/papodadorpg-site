@@ -1,24 +1,24 @@
 {
- "atualizado": "2026-12-20T23:33:45+00:00",
- "aovivo": [],
- "agendadas": [
+ "atualizado": "2026-12-22T02:08:54+00:00",
+ "aovivo": [
   {
    "id": "f95xygc5E00",
    "titulo": "D&D 5.5 Maldição de Strahd - Episódio 38",
-   "inicio": "2026-12-21T17:10:00+00:00",
    "capa": "img/yt/f95xygc5E00-g.webp"
+  }
+ ],
+ "agendadas": [
+  {
+   "id": "iCiGWkXLpfo",
+   "titulo": "D&D 5.5 Descida ao Avernus - Episódio 36",
+   "inicio": "2026-12-24T00:00:00+00:00",
+   "capa": "img/yt/iCiGWkXLpfo-g.webp"
   },
   {
    "id": "_7nDSjcWkkA",
    "titulo": "D&D 5.5 Príncipes do Apocalipse - Episódio 15",
-   "inicio": "2026-12-22T17:10:00+00:00",
+   "inicio": "2027-01-05T23:00:00+00:00",
    "capa": "img/yt/_7nDSjcWkkA-g.webp"
-  },
-  {
-   "id": "iCiGWkXLpfo",
-   "titulo": "D&D 5.5 Descida ao Avernus - Episódio 36",
-   "inicio": "2026-12-23T17:10:00+00:00",
-   "capa": "img/yt/iCiGWkXLpfo-g.webp"
   }
  ],
  "itens": [
@@ -62,6 +62,11 @@
  ],
  "shorts": [
   {
+   "id": "iPTs-L5H0XU",
+   "titulo": "Só mais um dos meus descartes | Maldição de Strahd Ep. 37 #shorts",
+   "capa": "img/yt/iPTs-L5H0XU-s.webp"
+  },
+  {
    "id": "8y30Wc_kHmo",
    "titulo": "D&D de terror: tabuleiro Ouija, chá fantasma e doninhas | A Lua Tortuosa Ep. 7 #shorts",
    "capa": "img/yt/8y30Wc_kHmo-s.webp"
@@ -95,11 +100,6 @@
    "id": "X5xjyvAafsM",
    "titulo": "A Cidadela Sem Sol (The Sunless Citadel) em D&D 5.5 | Contos dos Reinos Esquecidos Ep. 4 #shorts",
    "capa": "img/yt/X5xjyvAafsM-s.webp"
-  },
-  {
-   "id": "K1YSHr_j4Oc",
-   "titulo": "Cagado de sangue de aranha | Contos dos Reinos Esquecidos Ep. 3 #shorts",
-   "capa": "img/yt/K1YSHr_j4Oc-s.webp"
   }
  ]
 }
