@@ -1,18 +1,18 @@
 {
- "atualizado": "2026-12-23T00:29:04+00:00",
+ "atualizado": "2026-12-24T00:20:53+00:00",
  "aovivo": [],
  "agendadas": [
-  {
-   "id": "iCiGWkXLpfo",
-   "titulo": "D&D 5.5 Descida ao Avernus - Episódio 36",
-   "inicio": "2026-12-24T00:00:00+00:00",
-   "capa": "img/yt/iCiGWkXLpfo-g.webp"
-  },
   {
    "id": "_7nDSjcWkkA",
    "titulo": "D&D 5.5 Príncipes do Apocalipse - Episódio 15",
    "inicio": "2027-01-05T23:00:00+00:00",
    "capa": "img/yt/_7nDSjcWkkA-g.webp"
+  },
+  {
+   "id": "iCiGWkXLpfo",
+   "titulo": "D&D 5.5 Descida ao Avernus - Episódio 36",
+   "inicio": "2027-01-06T23:00:00+00:00",
+   "capa": "img/yt/iCiGWkXLpfo-g.webp"
   }
  ],
  "itens": [
@@ -56,6 +56,11 @@
  ],
  "shorts": [
   {
+   "id": "64U3cDgrmQo",
+   "titulo": "Onde vocês pensam que vão? | Descida ao Avernus Ep. 35 #shorts",
+   "capa": "img/yt/64U3cDgrmQo-s.webp"
+  },
+  {
    "id": "cuwfTHpPh1c",
    "titulo": "Nenhum de nós correndo | Príncipes do Apocalipse Ep. 14 #shorts",
    "capa": "img/yt/cuwfTHpPh1c-s.webp"
@@ -89,11 +94,6 @@
    "id": "eEzgC4sZlT8",
    "titulo": "Tem rostos no meio das vinhas | Além do Mar Sem Fim Ep. 24 #shorts",
    "capa": "img/yt/eEzgC4sZlT8-s.webp"
-  },
-  {
-   "id": "0JQ-V-Ezj8g",
-   "titulo": "Fantasmas de Saltmarsh D&D 5.5: Revivify, um casulo e o braço do troll | Ep. 36 #shorts",
-   "capa": "img/yt/0JQ-V-Ezj8g-s.webp"
   }
  ]
 }
