@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T00:20:53+00:00",
+ "atualizado": "2026-12-25T00:14:51+00:00",
  "aovivo": [],
  "agendadas": [
   {
@@ -17,11 +17,17 @@
  ],
  "itens": [
   {
+   "id": "6JoSP8i7P6o",
+   "titulo": "Melhores momentos do Papo Dado RPG em 2026 | D&D 5.5 ao vivo: Strahd, Acererak e Zariel",
+   "data": "2026-12-24T19:14:51+00:00",
+   "capa": "img/yt/6JoSP8i7P6o.jpg",
+   "capa_grande": "img/yt/6JoSP8i7P6o-g.webp"
+  },
+  {
    "id": "f95xygc5E00",
    "titulo": "D&D 5.5 Maldição de Strahd - Episódio 38 | Emboscadas",
    "data": "2026-12-22T03:29:04+00:00",
-   "capa": "img/yt/f95xygc5E00.jpg",
-   "capa_grande": "img/yt/f95xygc5E00-g.webp"
+   "capa": "img/yt/f95xygc5E00.jpg"
   },
   {
    "id": "-bEXqbcOsbc",
@@ -46,12 +52,6 @@
    "titulo": "D&D 5.5 Fantasmas de Saltmarsh - Episódio 36 | Revivendo Memórias",
    "data": "2026-12-17T02:38:08+00:00",
    "capa": "img/yt/jA7gGbAmK5A.jpg"
-  },
-  {
-   "id": "fxGEPGkqhXA",
-   "titulo": "D&D 5.5 Contos dos Reinos Esquecidos - Episódio 04 | A Fortaleza Caída",
-   "data": "2026-12-16T03:11:53+00:00",
-   "capa": "img/yt/fxGEPGkqhXA.jpg"
   }
  ],
  "shorts": [
