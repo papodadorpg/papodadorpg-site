@@ -1,30 +1,6 @@
 {
- "atualizado": "2026-12-27T23:52:03+00:00",
+ "atualizado": "2026-12-29T02:57:19+00:00",
  "itens": [
-  {
-   "slug": "vecna-a-beira-da-ruina-e998t6hx",
-   "nome": "Vecna À Beira da Ruína",
-   "url": "https://mesaquest.com.br/mesas/vecna-a-beira-da-ruina-e998t6hx",
-   "mestre": "Henrique Müller",
-   "sistema": "Dungeons & Dragons 5.5e (2024)",
-   "descricao": "\"Quando a própria realidade começa a ruir, até os deuses seguram o fôlego.\" Algo está terrivelmente errado no tecido do multiverso. Sinais sutis — e outros nem tanto — indicam que forças antigas, esquecidas e perigosas…",
-   "inicio": "2026-12-28T20:00:00-03:00",
-   "fim": "2026-12-28T23:00:00-03:00",
-   "vagas": 0,
-   "lotada": true,
-   "preco": "R$ 100,00/mês",
-   "nivel": "Todos os níveis",
-   "tipo": "Campanha",
-   "frequencia": "Quinzenal",
-   "duracao_min": 180,
-   "ferramentas": [
-    "Foundry VTT",
-    "VDO Ninja"
-   ],
-   "ao_vivo": true,
-   "criada_em": "2025-12-02T03:58:00.053Z",
-   "capa": "img/mq/vecna-a-beira-da-ruina-e998t6hx.webp"
-  },
   {
    "slug": "contos-dos-reinos-esquecidos-ja99t4h7",
    "nome": "Contos dos Reinos Esquecidos",
@@ -58,8 +34,8 @@
    "descricao": "Quemlândia, 1986 Em Quemlândia, o Natal vem com sino e canção, biscoito no forno e laço no portão. Mas vocês acordaram e… que situação! Cadê os presentes? Cadê a decoração? Levaram a árvore, a ceia e o pudim. Quem deixa…",
    "inicio": "2026-12-30T19:30:00-03:00",
    "fim": "2026-12-30T22:30:00-03:00",
-   "vagas": 2,
-   "lotada": false,
+   "vagas": 0,
+   "lotada": true,
    "preco": "R$ 60,00 (pagamento único)",
    "nivel": "Todos os níveis",
    "tipo": "One-shot",
@@ -242,6 +218,30 @@
    "ao_vivo": true,
    "criada_em": "2025-12-02T04:50:27.695Z",
    "capa": "img/mq/odisseia-dos-lordes-dragoes-4x844vrw.webp"
+  },
+  {
+   "slug": "vecna-a-beira-da-ruina-e998t6hx",
+   "nome": "Vecna À Beira da Ruína",
+   "url": "https://mesaquest.com.br/mesas/vecna-a-beira-da-ruina-e998t6hx",
+   "mestre": "Henrique Müller",
+   "sistema": "Dungeons & Dragons 5.5e (2024)",
+   "descricao": "\"Quando a própria realidade começa a ruir, até os deuses seguram o fôlego.\" Algo está terrivelmente errado no tecido do multiverso. Sinais sutis — e outros nem tanto — indicam que forças antigas, esquecidas e perigosas…",
+   "inicio": "2027-01-11T20:00:00-03:00",
+   "fim": "2027-01-11T23:00:00-03:00",
+   "vagas": 0,
+   "lotada": true,
+   "preco": "R$ 100,00/mês",
+   "nivel": "Todos os níveis",
+   "tipo": "Campanha",
+   "frequencia": "Quinzenal",
+   "duracao_min": 180,
+   "ferramentas": [
+    "Foundry VTT",
+    "VDO Ninja"
+   ],
+   "ao_vivo": true,
+   "criada_em": "2025-12-02T03:58:00.053Z",
+   "capa": "img/mq/vecna-a-beira-da-ruina-e998t6hx.webp"
   }
  ]
 }
