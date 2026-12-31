@@ -1,56 +1,6 @@
 {
- "atualizado": "2026-12-30T01:20:15+00:00",
+ "atualizado": "2026-12-31T01:02:58+00:00",
  "itens": [
-  {
-   "slug": "operacao-natal-t1j0kzbs",
-   "nome": "Operação Natal",
-   "url": "https://mesaquest.com.br/mesas/operacao-natal-t1j0kzbs",
-   "mestre": "Elisinha Müller",
-   "sistema": "Tales From the Loop",
-   "descricao": "Quemlândia, 1986 Em Quemlândia, o Natal vem com sino e canção, biscoito no forno e laço no portão. Mas vocês acordaram e… que situação! Cadê os presentes? Cadê a decoração? Levaram a árvore, a ceia e o pudim. Quem deixa…",
-   "inicio": "2026-12-30T19:30:00-03:00",
-   "fim": "2026-12-30T22:30:00-03:00",
-   "vagas": 0,
-   "lotada": true,
-   "preco": "R$ 60,00 (pagamento único)",
-   "nivel": "Todos os níveis",
-   "tipo": "One-shot",
-   "frequencia": "",
-   "duracao_min": 180,
-   "ferramentas": [
-    "Discord",
-    "Google Meet",
-    "Worldcraft",
-    "Whatsapp"
-   ],
-   "ao_vivo": false,
-   "criada_em": "2026-12-07T22:29:01.140Z",
-   "capa": "img/mq/operacao-natal-t1j0kzbs.webp"
-  },
-  {
-   "slug": "fantasmas-de-saltmarsh-507ts3gb",
-   "nome": "Fantasmas de Saltmarsh",
-   "url": "https://mesaquest.com.br/mesas/fantasmas-de-saltmarsh-507ts3gb",
-   "mestre": "Henrique Müller",
-   "sistema": "Dungeons & Dragons 5.5e (2024)",
-   "descricao": "⚓ \"Ouçam, marujos... deixem que um velho lhes conte sobre Saltmarsh...\" “Reúnam-se, reúnam-se... Tragam o rum, e não interrompam, se quiserem dormir em paz esta noite.” O velho ergueu a caneca com mãos trêmulas…",
-   "inicio": "2026-12-30T20:00:00-03:00",
-   "fim": "2026-12-30T23:00:00-03:00",
-   "vagas": 0,
-   "lotada": true,
-   "preco": "R$ 100,00/mês",
-   "nivel": "Todos os níveis",
-   "tipo": "Campanha",
-   "frequencia": "Quinzenal",
-   "duracao_min": 180,
-   "ferramentas": [
-    "Foundry VTT",
-    "VDO Ninja"
-   ],
-   "ao_vivo": true,
-   "criada_em": "2025-12-02T04:05:59.217Z",
-   "capa": "img/mq/fantasmas-de-saltmarsh-507ts3gb.webp"
-  },
   {
    "slug": "autoral-alem-do-mar-sem-fim-rasf80y8",
    "nome": "[Autoral] Além do Mar Sem Fim",
@@ -242,6 +192,30 @@
    "ao_vivo": true,
    "criada_em": "2026-10-22T16:09:32.708Z",
    "capa": "img/mq/contos-dos-reinos-esquecidos-ja99t4h7.webp"
+  },
+  {
+   "slug": "fantasmas-de-saltmarsh-507ts3gb",
+   "nome": "Fantasmas de Saltmarsh",
+   "url": "https://mesaquest.com.br/mesas/fantasmas-de-saltmarsh-507ts3gb",
+   "mestre": "Henrique Müller",
+   "sistema": "Dungeons & Dragons 5.5e (2024)",
+   "descricao": "⚓ \"Ouçam, marujos... deixem que um velho lhes conte sobre Saltmarsh...\" “Reúnam-se, reúnam-se... Tragam o rum, e não interrompam, se quiserem dormir em paz esta noite.” O velho ergueu a caneca com mãos trêmulas…",
+   "inicio": "2027-01-13T20:00:00-03:00",
+   "fim": "2027-01-13T23:00:00-03:00",
+   "vagas": 0,
+   "lotada": true,
+   "preco": "R$ 100,00/mês",
+   "nivel": "Todos os níveis",
+   "tipo": "Campanha",
+   "frequencia": "Quinzenal",
+   "duracao_min": 180,
+   "ferramentas": [
+    "Foundry VTT",
+    "VDO Ninja"
+   ],
+   "ao_vivo": true,
+   "criada_em": "2025-12-02T04:05:59.217Z",
+   "capa": "img/mq/fantasmas-de-saltmarsh-507ts3gb.webp"
   }
  ]
 }
